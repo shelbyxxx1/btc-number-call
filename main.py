@@ -1,3 +1,5 @@
+"""Write one deterministic Bitcoin forecast with a single-sentence rationale."""
+
 import os
 from pathlib import Path
 
@@ -9,6 +11,8 @@ def main():
     output_path = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output") + "/entry.txt")
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(ENTRY_TEXT, encoding="utf-8")
+    written_text = output_path.read_text(encoding="utf-8")
+    assert written_text == ENTRY_TEXT and 1 <= len(written_text) <= 280
 
 
 if __name__ == "__main__":
