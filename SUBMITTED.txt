@@ -1,0 +1,4 @@
+submission: 01a24917-26d9-7671-b9b5-85ca38904a7b
+competition: u-clever-harbor-75-call-the-bitcoin-number-858dd2c2
+commit: 18fd82c0250f7fc3a71eeb7a0eafdcf6a239e5f1
+title: Latent Locus
